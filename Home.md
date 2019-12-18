@@ -1,4 +1,4 @@
-* For the API reference and developer documentation head over to the auto generated [GoDoc]() documentation.
+* For the API reference and developer documentation head over to [here](https://github.com/CarLiveChainCo/goiov/wiki/api).
 * GIOV is base on go-ethereum code, so if you find geth in this wiki, replace it with giov and try again ;-)
 
 This is the Wiki for the official Go implementation of IOV, A Decentralized and Incentivized Social Networking Protocol.For generic IOV-related information see our [website](https://blockchain.iovscan.com/iov/en/index.html/).
