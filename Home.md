@@ -18,4 +18,6 @@ Main entry points:
 
 Sidebar lists all pages.
 
-```If you require any further information, feel free to contact me. []()```
+```
+If you require any further information, feel free to contact me. [contact@carlive.io](contact@carlive.io)
+```
