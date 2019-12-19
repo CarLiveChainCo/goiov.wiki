@@ -15,5 +15,3 @@ Main entry points:
 * Whisper v6
 
 Sidebar lists all pages.
-
-**If you require any further information, feel free to contact me.<contact@carlive.io>.**
